@@ -133,8 +133,9 @@ authority, peer review, or scientific correctness.
 ### How each check was admitted
 
 A gate that validates other people's verification should say how its own checks
-got in. All eleven entries below were proposed and accepted by the same party,
-and none has been reviewed by anyone outside the project.
+got in. The ten shipped checks below were proposed and accepted by the same
+party; one additional check is proposed but not yet accepted. No external review
+is recorded in this repository.
 
 | check | admitted |
 |---|---|
